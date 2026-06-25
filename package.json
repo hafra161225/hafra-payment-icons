@@ -1,0 +1,65 @@
+{
+  "name": "hafra-payment-icons",
+  "version": "0.1.0",
+  "description": "Hafra Payment Icons — Malawian bank and mobile money (MoMo) icons with image and image-and-text variants. Supports customizable colors.",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./assets/*": "./dist/assets/*"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "npm run process-icons && tsup",
+    "prepublishOnly": "npm run build",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "process-icons": "tsx scripts/process-icons.ts",
+    "preview": "vite",
+    "build:docs": "vite build",
+    "preview:docs": "vite preview"
+  },
+  "peerDependencies": {
+    "react": ">=17.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "sharp": "^0.33.5",
+    "tsup": "^8.4.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vite": "^6.0.0"
+  },
+  "keywords": [
+    "malawi",
+    "banks",
+    "mobile-money",
+    "momo",
+    "airtel-money",
+    "mpamba",
+    "icons",
+    "react"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hafra161225/hafra-payment-icons"
+  }
+}

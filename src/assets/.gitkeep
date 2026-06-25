@@ -1,0 +1,20 @@
+Drop source PNG files here using this layout:
+
+```
+src/assets/{provider-id}/icon-source.png
+```
+
+The build extracts the logo mark (white shape) from the background and saves a colorable mask as `icon.png`.
+
+## Provider IDs
+
+**Banks:** `cdh`, `centenary`, `ecobank`, `fdh`, `first-capital`, `national-bank`, `nbs`, `standard-bank`, `mbc`
+
+**MoMo:** `airtel-money`, `mpamba`
+
+After adding source PNGs, run:
+
+```bash
+npm run process-icons
+npm run build
+```
