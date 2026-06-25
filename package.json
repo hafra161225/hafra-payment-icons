@@ -24,7 +24,7 @@
     "typecheck": "tsc --noEmit",
     "process-icons": "tsx scripts/process-icons.ts",
     "preview": "vite",
-    "build:docs": "vite build",
+    "build:docs": "vite build && node --input-type=module -e \"import { writeFileSync } from 'fs'; writeFileSync('docs-dist/.nojekyll', '');\"",
     "preview:docs": "vite preview"
   },
   "peerDependencies": {
